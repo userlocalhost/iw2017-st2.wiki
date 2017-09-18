@@ -25,10 +25,5 @@ Sensu Client (Mock) は以下の Check Result を送り、これらを Sensu Pac
 #### 実際の処理
 (TODO)
 
-#### Rule の記述
-```
-(TODO)
-```
-
 ### 動作確認方法
 (TODO)
